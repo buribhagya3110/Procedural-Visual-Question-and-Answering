@@ -1,0 +1,237 @@
+{
+    "title": "Cookies Procedure",
+    "poster_type": "text_procedure",
+    "is_textless": false,
+    "metadata": {
+        "title": "Cookies Procedure",
+        "total_steps": 6,
+        "start_step": 1,
+        "end_step": 6,
+        "flow_direction": "Left-to-Right",
+        "is_textless": false,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: Preheat oven and prepare baking pan/dish",
+            "action": "Preheat oven and prepare baking pan/dish",
+            "visual_desc": "Preheat oven and prepare baking pan/dish",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    464,
+                    0
+                ],
+                [
+                    464,
+                    40
+                ],
+                [
+                    0,
+                    40
+                ]
+            ],
+            "box_xywh": [
+                0,
+                0,
+                464,
+                40
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Measure and mix dry and wet ingredients",
+            "action": "Measure and mix dry and wet ingredients",
+            "visual_desc": "Measure and mix dry and wet ingredients",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    40
+                ],
+                [
+                    464,
+                    40
+                ],
+                [
+                    464,
+                    80
+                ],
+                [
+                    0,
+                    80
+                ]
+            ],
+            "box_xywh": [
+                0,
+                40,
+                464,
+                40
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: INGREDIENTS. | CREAM | BUTTER | SUGAR | ‘ADD | EGGS | VANILLA | ‘wniisk | Dry | INGREDIENTS,",
+            "action": "INGREDIENTS. | CREAM | BUTTER | SUGAR | ‘ADD | EGGS | VANILLA | ‘wniisk | Dry | INGREDIENTS,",
+            "visual_desc": "Stir batter thoroughly until smooth",
+            "ocr_text": "INGREDIENTS. | CREAM | BUTTER | SUGAR | ‘ADD | EGGS | VANILLA | ‘wniisk | Dry | INGREDIENTS,",
+            "source": "dual",
+            "box": [
+                [
+                    0,
+                    80
+                ],
+                [
+                    464,
+                    80
+                ],
+                [
+                    464,
+                    120
+                ],
+                [
+                    0,
+                    120
+                ]
+            ],
+            "box_xywh": [
+                0,
+                80,
+                464,
+                40
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Pour mixture evenly into prepared pan",
+            "action": "Pour mixture evenly into prepared pan",
+            "visual_desc": "Pour mixture evenly into prepared pan",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    120
+                ],
+                [
+                    464,
+                    120
+                ],
+                [
+                    464,
+                    160
+                ],
+                [
+                    0,
+                    160
+                ]
+            ],
+            "box_xywh": [
+                0,
+                120,
+                464,
+                40
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": 5
+        },
+        "5": {
+            "step_number": 5,
+            "text": "Step 5: Bake in oven until set and cooked through",
+            "action": "Bake in oven until set and cooked through",
+            "visual_desc": "Bake in oven until set and cooked through",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    160
+                ],
+                [
+                    464,
+                    160
+                ],
+                [
+                    464,
+                    200
+                ],
+                [
+                    0,
+                    200
+                ]
+            ],
+            "box_xywh": [
+                0,
+                160,
+                464,
+                40
+            ],
+            "confidence": 0.95,
+            "previous": 4,
+            "next": 6
+        },
+        "6": {
+            "step_number": 6,
+            "text": "Step 6: Allow to cool, slice into portions, and serve",
+            "action": "Allow to cool, slice into portions, and serve",
+            "visual_desc": "Allow to cool, slice into portions, and serve",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    200
+                ],
+                [
+                    464,
+                    200
+                ],
+                [
+                    464,
+                    240
+                ],
+                [
+                    0,
+                    240
+                ]
+            ],
+            "box_xywh": [
+                0,
+                200,
+                464,
+                40
+            ],
+            "confidence": 0.95,
+            "previous": 5,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

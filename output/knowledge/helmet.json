@@ -1,0 +1,28 @@
+{
+    "title": "HELMET",
+    "metadata": {
+        "total_steps": 3
+    },
+    "steps": {
+        "2": {
+            "step_number": 2,
+            "action": "two-finger",
+            "previous": 1,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "action": "width sSs sGD PLACE ON HEAD ADJUST FIT & TILT SECURE CHIN STRAP TEST FIT & STABILI",
+            "previous": 3,
+            "next": 8
+        },
+        "8": {
+            "step_number": 8,
+            "action": "GOOD CONDITION ADJUST STRAP TENSION CHECK CERTIFICATION CLEAN VISOR & SHELL STORE PROPERLY",
+            "previous": 7,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": []
+}

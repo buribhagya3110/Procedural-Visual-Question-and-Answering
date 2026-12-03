@@ -1,0 +1,237 @@
+{
+    "title": "Egg Procedure",
+    "poster_type": "text_procedure",
+    "is_textless": false,
+    "metadata": {
+        "title": "Egg Procedure",
+        "total_steps": 6,
+        "start_step": 1,
+        "end_step": 6,
+        "flow_direction": "Left-to-Right",
+        "is_textless": false,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: Preheat oven and prepare baking pan/dish",
+            "action": "Preheat oven and prepare baking pan/dish",
+            "visual_desc": "Preheat oven and prepare baking pan/dish",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    436,
+                    0
+                ],
+                [
+                    436,
+                    40
+                ],
+                [
+                    0,
+                    40
+                ]
+            ],
+            "box_xywh": [
+                0,
+                0,
+                436,
+                40
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Measure and mix dry and wet ingredients",
+            "action": "Measure and mix dry and wet ingredients",
+            "visual_desc": "Measure and mix dry and wet ingredients",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    40
+                ],
+                [
+                    436,
+                    40
+                ],
+                [
+                    436,
+                    80
+                ],
+                [
+                    0,
+                    80
+                ]
+            ],
+            "box_xywh": [
+                0,
+                40,
+                436,
+                40
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Stir batter thoroughly until smooth",
+            "action": "Stir batter thoroughly until smooth",
+            "visual_desc": "Stir batter thoroughly until smooth",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    80
+                ],
+                [
+                    436,
+                    80
+                ],
+                [
+                    436,
+                    120
+                ],
+                [
+                    0,
+                    120
+                ]
+            ],
+            "box_xywh": [
+                0,
+                80,
+                436,
+                40
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Pour mixture evenly into prepared pan",
+            "action": "Pour mixture evenly into prepared pan",
+            "visual_desc": "Pour mixture evenly into prepared pan",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    120
+                ],
+                [
+                    436,
+                    120
+                ],
+                [
+                    436,
+                    160
+                ],
+                [
+                    0,
+                    160
+                ]
+            ],
+            "box_xywh": [
+                0,
+                120,
+                436,
+                40
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": 5
+        },
+        "5": {
+            "step_number": 5,
+            "text": "Step 5: Bake in oven until set and cooked through",
+            "action": "Bake in oven until set and cooked through",
+            "visual_desc": "Bake in oven until set and cooked through",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    160
+                ],
+                [
+                    436,
+                    160
+                ],
+                [
+                    436,
+                    200
+                ],
+                [
+                    0,
+                    200
+                ]
+            ],
+            "box_xywh": [
+                0,
+                160,
+                436,
+                40
+            ],
+            "confidence": 0.95,
+            "previous": 4,
+            "next": 6
+        },
+        "6": {
+            "step_number": 6,
+            "text": "Step 6: (COOK | WHITES | UNCOVER | REMOVEFROMPAN | SEASON | YOLK.",
+            "action": "(COOK | WHITES | UNCOVER | REMOVEFROMPAN | SEASON | YOLK.",
+            "visual_desc": "Allow to cool, slice into portions, and serve",
+            "ocr_text": "(COOK | WHITES | UNCOVER | REMOVEFROMPAN | SEASON | YOLK.",
+            "source": "dual",
+            "box": [
+                [
+                    0,
+                    200
+                ],
+                [
+                    436,
+                    200
+                ],
+                [
+                    436,
+                    240
+                ],
+                [
+                    0,
+                    240
+                ]
+            ],
+            "box_xywh": [
+                0,
+                200,
+                436,
+                40
+            ],
+            "confidence": 0.95,
+            "previous": 5,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

@@ -1,0 +1,345 @@
+{
+    "title": "Donation Procedure",
+    "poster_type": "text_procedure",
+    "is_textless": false,
+    "metadata": {
+        "title": "Donation Procedure",
+        "total_steps": 9,
+        "start_step": 1,
+        "end_step": 9,
+        "flow_direction": "Left-to-Right",
+        "is_textless": false,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: Assess the situation and ensure surroundings are safe",
+            "action": "Assess the situation and ensure surroundings are safe",
+            "visual_desc": "Assess the situation and ensure surroundings are safe",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    87
+                ],
+                [
+                    122,
+                    87
+                ],
+                [
+                    122,
+                    169
+                ],
+                [
+                    0,
+                    169
+                ]
+            ],
+            "box_xywh": [
+                0,
+                87,
+                122,
+                82
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Sanitize hands and wear protective gloves or mask",
+            "action": "Sanitize hands and wear protective gloves or mask",
+            "visual_desc": "Sanitize hands and wear protective gloves or mask",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    641,
+                    87
+                ],
+                [
+                    764,
+                    87
+                ],
+                [
+                    764,
+                    169
+                ],
+                [
+                    641,
+                    169
+                ]
+            ],
+            "box_xywh": [
+                641,
+                87,
+                123,
+                82
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Administer primary care or apply clean dressing/bandage",
+            "action": "Administer primary care or apply clean dressing/bandage",
+            "visual_desc": "Administer primary care or apply clean dressing/bandage",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    958,
+                    87
+                ],
+                [
+                    1098,
+                    87
+                ],
+                [
+                    1098,
+                    169
+                ],
+                [
+                    958,
+                    169
+                ]
+            ],
+            "box_xywh": [
+                958,
+                87,
+                140,
+                82
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Keep patient calm and call emergency services if needed",
+            "action": "Keep patient calm and call emergency services if needed",
+            "visual_desc": "Keep patient calm and call emergency services if needed",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    310
+                ],
+                [
+                    122,
+                    310
+                ],
+                [
+                    122,
+                    380
+                ],
+                [
+                    0,
+                    380
+                ]
+            ],
+            "box_xywh": [
+                0,
+                310,
+                122,
+                70
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": 5
+        },
+        "5": {
+            "step_number": 5,
+            "text": "Step 5: Monitor vital signs and comfort the patient",
+            "action": "Monitor vital signs and comfort the patient",
+            "visual_desc": "Monitor vital signs and comfort the patient",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    641,
+                    310
+                ],
+                [
+                    764,
+                    310
+                ],
+                [
+                    764,
+                    380
+                ],
+                [
+                    641,
+                    380
+                ]
+            ],
+            "box_xywh": [
+                641,
+                310,
+                123,
+                70
+            ],
+            "confidence": 0.95,
+            "previous": 4,
+            "next": 6
+        },
+        "6": {
+            "step_number": 6,
+            "text": "Step 6: Document care details and hand over to medical professionals",
+            "action": "Document care details and hand over to medical professionals",
+            "visual_desc": "Document care details and hand over to medical professionals",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    958,
+                    310
+                ],
+                [
+                    1098,
+                    310
+                ],
+                [
+                    1098,
+                    380
+                ],
+                [
+                    958,
+                    380
+                ]
+            ],
+            "box_xywh": [
+                958,
+                310,
+                140,
+                70
+            ],
+            "confidence": 0.95,
+            "previous": 5,
+            "next": 7
+        },
+        "7": {
+            "step_number": 7,
+            "text": "Step 7: Mouse",
+            "action": "Mouse",
+            "visual_desc": "Mouse",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    641
+                ],
+                [
+                    122,
+                    641
+                ],
+                [
+                    122,
+                    701
+                ],
+                [
+                    0,
+                    701
+                ]
+            ],
+            "box_xywh": [
+                0,
+                641,
+                122,
+                60
+            ],
+            "confidence": 0.95,
+            "previous": 6,
+            "next": 8
+        },
+        "8": {
+            "step_number": 8,
+            "text": "Step 8: Walking",
+            "action": "Walking",
+            "visual_desc": "Walking",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    641,
+                    641
+                ],
+                [
+                    764,
+                    641
+                ],
+                [
+                    764,
+                    701
+                ],
+                [
+                    641,
+                    701
+                ]
+            ],
+            "box_xywh": [
+                641,
+                641,
+                123,
+                60
+            ],
+            "confidence": 0.95,
+            "previous": 7,
+            "next": 9
+        },
+        "9": {
+            "step_number": 9,
+            "text": "Step 9: Smoking",
+            "action": "Smoking",
+            "visual_desc": "Smoking",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    958,
+                    641
+                ],
+                [
+                    1098,
+                    641
+                ],
+                [
+                    1098,
+                    701
+                ],
+                [
+                    958,
+                    701
+                ]
+            ],
+            "box_xywh": [
+                958,
+                641,
+                140,
+                60
+            ],
+            "confidence": 0.95,
+            "previous": 8,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

@@ -1,0 +1,46 @@
+{
+    "title": "TB TESTING & TREATMENT",
+    "metadata": {
+        "total_steps": 6
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "action": "",
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "action": "SYMPTOM REVIEW TEST (TST) IGRA IGRA",
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "action": "",
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "action": "- APPLY TUBERCULIN VISIT CLINIC & DRAW BLOOD HAVE A CHEST SKIN TEST (TST) REVIEW SYMPTOMS X-RAY (CXR) FOR IGRA TEST TREATMENT PLAN TREATMENT PLAN RESULTS & DIAGNOSIS SUPPORT & MONITORING",
+            "previous": 3,
+            "next": 5
+        },
+        "5": {
+            "step_number": 5,
+            "action": "(ACTIVE TB) (LATENT TB) 6-9 month 3-9 Z H MONTH TB Positive Lateat TB B RE-CHECK APPOINTMENT FOLLOW SHORT LATENT GET COMMUNITY SUPPOR TAKE LONG-TERM ACTIVE INTERPRET RESULTS",
+            "previous": 4,
+            "next": 6
+        },
+        "7": {
+            "step_number": 7,
+            "action": "",
+            "previous": 6,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": []
+}

@@ -1,0 +1,93 @@
+{
+    "title": "Pasta Procedure",
+    "poster_type": "text_procedure",
+    "is_textless": false,
+    "metadata": {
+        "title": "Pasta Procedure",
+        "total_steps": 2,
+        "start_step": 1,
+        "end_step": 2,
+        "flow_direction": "Left-to-Right",
+        "is_textless": false,
+        "detected_step_numbers": [
+            1,
+            2
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: BUTTER®& | CREAM. | SSS",
+            "action": "BUTTER®& | CREAM. | SSS",
+            "visual_desc": "Cooking",
+            "ocr_text": "BUTTER®& | CREAM. | SSS",
+            "source": "dual",
+            "box": [
+                [
+                    33,
+                    105
+                ],
+                [
+                    113,
+                    105
+                ],
+                [
+                    113,
+                    169
+                ],
+                [
+                    33,
+                    169
+                ]
+            ],
+            "box_xywh": [
+                33,
+                105,
+                80,
+                64
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: CHEESE. | SEASON,",
+            "action": "CHEESE. | SEASON,",
+            "visual_desc": "Chopping",
+            "ocr_text": "CHEESE. | SEASON,",
+            "source": "dual",
+            "box": [
+                [
+                    245,
+                    105
+                ],
+                [
+                    327,
+                    105
+                ],
+                [
+                    327,
+                    169
+                ],
+                [
+                    245,
+                    169
+                ]
+            ],
+            "box_xywh": [
+                245,
+                105,
+                82,
+                64
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

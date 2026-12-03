@@ -1,0 +1,129 @@
+{
+    "title": "Covid Procedure",
+    "poster_type": "text_procedure",
+    "is_textless": false,
+    "metadata": {
+        "title": "Covid Procedure",
+        "total_steps": 3,
+        "start_step": 2,
+        "end_step": 4,
+        "flow_direction": "Left-to-Right",
+        "is_textless": false,
+        "detected_step_numbers": [
+            2,
+            3,
+            4
+        ]
+    },
+    "steps": {
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Sanitize hands and wear protective gloves or mask",
+            "action": "Sanitize hands and wear protective gloves or mask",
+            "visual_desc": "Sanitize hands and wear protective gloves or mask",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    22,
+                    230
+                ],
+                [
+                    1372,
+                    230
+                ],
+                [
+                    1372,
+                    347
+                ],
+                [
+                    22,
+                    347
+                ]
+            ],
+            "box_xywh": [
+                22,
+                230,
+                1350,
+                117
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Administer primary care or apply clean dressing/bandage",
+            "action": "Administer primary care or apply clean dressing/bandage",
+            "visual_desc": "Administer primary care or apply clean dressing/bandage",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    22,
+                    402
+                ],
+                [
+                    1372,
+                    402
+                ],
+                [
+                    1372,
+                    558
+                ],
+                [
+                    22,
+                    558
+                ]
+            ],
+            "box_xywh": [
+                22,
+                402,
+                1350,
+                156
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Appointment | Confirmation",
+            "action": "Appointment | Confirmation",
+            "visual_desc": "Keep patient calm and call emergency services if needed",
+            "ocr_text": "Appointment | Confirmation",
+            "source": "dual",
+            "box": [
+                [
+                    22,
+                    58
+                ],
+                [
+                    1372,
+                    58
+                ],
+                [
+                    1372,
+                    225
+                ],
+                [
+                    22,
+                    225
+                ]
+            ],
+            "box_xywh": [
+                22,
+                58,
+                1350,
+                167
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

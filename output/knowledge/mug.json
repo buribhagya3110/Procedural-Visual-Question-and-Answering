@@ -1,0 +1,165 @@
+{
+    "title": "Mug Procedure",
+    "poster_type": "textless_icon_procedure",
+    "is_textless": true,
+    "metadata": {
+        "title": "Mug Procedure",
+        "total_steps": 4,
+        "start_step": 1,
+        "end_step": 4,
+        "flow_direction": "Left-to-Right",
+        "is_textless": true,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: Mixing",
+            "action": "Mixing",
+            "visual_desc": "Mixing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    100,
+                    39
+                ],
+                [
+                    196,
+                    39
+                ],
+                [
+                    196,
+                    108
+                ],
+                [
+                    100,
+                    108
+                ]
+            ],
+            "box_xywh": [
+                100,
+                39,
+                96,
+                69
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Mixing",
+            "action": "Mixing",
+            "visual_desc": "Mixing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    257,
+                    39
+                ],
+                [
+                    338,
+                    39
+                ],
+                [
+                    338,
+                    108
+                ],
+                [
+                    257,
+                    108
+                ]
+            ],
+            "box_xywh": [
+                257,
+                39,
+                81,
+                69
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Milk",
+            "action": "Milk",
+            "visual_desc": "Milk",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    100,
+                    169
+                ],
+                [
+                    196,
+                    169
+                ],
+                [
+                    196,
+                    240
+                ],
+                [
+                    100,
+                    240
+                ]
+            ],
+            "box_xywh": [
+                100,
+                169,
+                96,
+                71
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Turning on",
+            "action": "Turning on",
+            "visual_desc": "Turning on",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    257,
+                    169
+                ],
+                [
+                    338,
+                    169
+                ],
+                [
+                    338,
+                    240
+                ],
+                [
+                    257,
+                    240
+                ]
+            ],
+            "box_xywh": [
+                257,
+                169,
+                81,
+                71
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

@@ -1,0 +1,325 @@
+{
+    "title": "Hand Wash Procedure",
+    "poster_type": "textless_icon_procedure",
+    "is_textless": true,
+    "metadata": {
+        "title": "Hand Wash Procedure",
+        "total_steps": 8,
+        "start_step": 1,
+        "end_step": 8,
+        "flow_direction": "Left-to-Right",
+        "is_textless": true,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: Wetting hands with clean running water",
+            "action": "Wetting hands with clean running water",
+            "visual_desc": "Wetting hands with clean running water",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    8,
+                    109
+                ],
+                [
+                    418,
+                    109
+                ],
+                [
+                    418,
+                    504
+                ],
+                [
+                    8,
+                    504
+                ]
+            ],
+            "box_xywh": [
+                8,
+                109,
+                410,
+                395
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2,
+            "row": 1,
+            "col": 1
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Applying soap to cover hand surfaces",
+            "action": "Applying soap to cover hand surfaces",
+            "visual_desc": "Applying soap to cover hand surfaces",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    434,
+                    109
+                ],
+                [
+                    844,
+                    109
+                ],
+                [
+                    844,
+                    504
+                ],
+                [
+                    434,
+                    504
+                ]
+            ],
+            "box_xywh": [
+                434,
+                109,
+                410,
+                395
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3,
+            "row": 1,
+            "col": 2
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Rubbing palms together vigorously",
+            "action": "Rubbing palms together vigorously",
+            "visual_desc": "Rubbing palms together vigorously",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    860,
+                    109
+                ],
+                [
+                    1270,
+                    109
+                ],
+                [
+                    1270,
+                    504
+                ],
+                [
+                    860,
+                    504
+                ]
+            ],
+            "box_xywh": [
+                860,
+                109,
+                410,
+                395
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4,
+            "row": 1,
+            "col": 3
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Cleaning between fingers and interlacing fingers",
+            "action": "Cleaning between fingers and interlacing fingers",
+            "visual_desc": "Cleaning between fingers and interlacing fingers",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    1286,
+                    109
+                ],
+                [
+                    1696,
+                    109
+                ],
+                [
+                    1696,
+                    504
+                ],
+                [
+                    1286,
+                    504
+                ]
+            ],
+            "box_xywh": [
+                1286,
+                109,
+                410,
+                395
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": 5,
+            "row": 1,
+            "col": 4
+        },
+        "5": {
+            "step_number": 5,
+            "text": "Step 5: Rubbing the back of hands and cleaning thumbs",
+            "action": "Rubbing the back of hands and cleaning thumbs",
+            "visual_desc": "Rubbing the back of hands and cleaning thumbs",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    8,
+                    520
+                ],
+                [
+                    418,
+                    520
+                ],
+                [
+                    418,
+                    915
+                ],
+                [
+                    8,
+                    915
+                ]
+            ],
+            "box_xywh": [
+                8,
+                520,
+                410,
+                395
+            ],
+            "confidence": 0.95,
+            "previous": 4,
+            "next": 6,
+            "row": 2,
+            "col": 1
+        },
+        "6": {
+            "step_number": 6,
+            "text": "Step 6: Rubbing fingertips and fingernails in palms",
+            "action": "Rubbing fingertips and fingernails in palms",
+            "visual_desc": "Rubbing fingertips and fingernails in palms",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    434,
+                    520
+                ],
+                [
+                    844,
+                    520
+                ],
+                [
+                    844,
+                    915
+                ],
+                [
+                    434,
+                    915
+                ]
+            ],
+            "box_xywh": [
+                434,
+                520,
+                410,
+                395
+            ],
+            "confidence": 0.95,
+            "previous": 5,
+            "next": 7,
+            "row": 2,
+            "col": 2
+        },
+        "7": {
+            "step_number": 7,
+            "text": "Step 7: Rinsing hands thoroughly under running water",
+            "action": "Rinsing hands thoroughly under running water",
+            "visual_desc": "Rinsing hands thoroughly under running water",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    860,
+                    520
+                ],
+                [
+                    1270,
+                    520
+                ],
+                [
+                    1270,
+                    915
+                ],
+                [
+                    860,
+                    915
+                ]
+            ],
+            "box_xywh": [
+                860,
+                520,
+                410,
+                395
+            ],
+            "confidence": 0.95,
+            "previous": 6,
+            "next": 8,
+            "row": 2,
+            "col": 3
+        },
+        "8": {
+            "step_number": 8,
+            "text": "Step 8: Drying hands thoroughly with a clean towel",
+            "action": "Drying hands thoroughly with a clean towel",
+            "visual_desc": "Drying hands thoroughly with a clean towel",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    1286,
+                    520
+                ],
+                [
+                    1696,
+                    520
+                ],
+                [
+                    1696,
+                    915
+                ],
+                [
+                    1286,
+                    915
+                ]
+            ],
+            "box_xywh": [
+                1286,
+                520,
+                410,
+                395
+            ],
+            "confidence": 0.95,
+            "previous": 7,
+            "next": null,
+            "row": 2,
+            "col": 4
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

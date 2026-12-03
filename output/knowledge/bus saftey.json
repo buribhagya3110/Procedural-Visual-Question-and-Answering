@@ -1,0 +1,237 @@
+{
+    "title": "Bus Saftey Procedure",
+    "poster_type": "text_procedure",
+    "is_textless": false,
+    "metadata": {
+        "title": "Bus Saftey Procedure",
+        "total_steps": 6,
+        "start_step": 1,
+        "end_step": 6,
+        "flow_direction": "Left-to-Right",
+        "is_textless": false,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: PUBLIC | BUS | SAFETY | INSTRUCTIONS",
+            "action": "PUBLIC | BUS | SAFETY | INSTRUCTIONS",
+            "visual_desc": "Wait in designated queue or platform area safely",
+            "ocr_text": "PUBLIC | BUS | SAFETY | INSTRUCTIONS",
+            "source": "dual",
+            "box": [
+                [
+                    0,
+                    0
+                ],
+                [
+                    1390,
+                    0
+                ],
+                [
+                    1390,
+                    125
+                ],
+                [
+                    0,
+                    125
+                ]
+            ],
+            "box_xywh": [
+                0,
+                0,
+                1390,
+                125
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: CHECK | FOR | TICKET | AWARE | (LOOK | LISTEN) | NEVER | LINGER | STOP | FOR | CROSSING | Gelaware | NEAR | CURBS | BUS | SIGNALS | VENDING | MACHINE",
+            "action": "CHECK | FOR | TICKET | AWARE | (LOOK | LISTEN) | NEVER | LINGER | STOP | FOR | CROSSING | Gelaware | NEAR | CURBS | BUS | SIGNALS | VENDING | MACHINE",
+            "visual_desc": "Board the vehicle carefully without pushing",
+            "ocr_text": "CHECK | FOR | TICKET | AWARE | (LOOK | LISTEN) | NEVER | LINGER | STOP | FOR | CROSSING | Gelaware | NEAR | CURBS | BUS | SIGNALS | VENDING | MACHINE",
+            "source": "dual",
+            "box": [
+                [
+                    0,
+                    125
+                ],
+                [
+                    1390,
+                    125
+                ],
+                [
+                    1390,
+                    250
+                ],
+                [
+                    0,
+                    250
+                ]
+            ],
+            "box_xywh": [
+                0,
+                125,
+                1390,
+                125
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Fasten seatbelt or hold onto secure safety handrail",
+            "action": "Fasten seatbelt or hold onto secure safety handrail",
+            "visual_desc": "Fasten seatbelt or hold onto secure safety handrail",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    250
+                ],
+                [
+                    1390,
+                    250
+                ],
+                [
+                    1390,
+                    375
+                ],
+                [
+                    0,
+                    375
+                ]
+            ],
+            "box_xywh": [
+                0,
+                250,
+                1390,
+                125
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: CHECK | FOR | TICKET | LOOK | AND | LISTEN | FOR | NEVER | LINGER | STOP | FOR | CROSSING | VENDING | MACHINE | APPROACHING | BUSES | NEAR | CURBS | BUS | SIGNALS | CONFIRM | DOORS | ARE | FULLY | BOARD | DIRECTLY | CHECK | FOR | APPROACHING | EXIT | SAFELY | COMPLETE | JOURN",
+            "action": "CHECK | FOR | TICKET | LOOK | AND | LISTEN | FOR | NEVER | LINGER | STOP | FOR | CROSSING | VENDING | MACHINE | APPROACHING | BUSES | NEAR | CURBS | BUS | SIGNALS | CONFIRM | DOORS | ARE | FULLY | BOARD | DIRECTLY | CHECK | FOR | APPROACHING | EXIT | SAFELY | COMPLETE | JOURN",
+            "visual_desc": "Remain seated and keep aisles clear while in motion",
+            "ocr_text": "CHECK | FOR | TICKET | LOOK | AND | LISTEN | FOR | NEVER | LINGER | STOP | FOR | CROSSING | VENDING | MACHINE | APPROACHING | BUSES | NEAR | CURBS | BUS | SIGNALS | CONFIRM | DOORS | ARE | FULLY | BOARD | DIRECTLY | CHECK | FOR | APPROACHING | EXIT | SAFELY | COMPLETE | JOURN",
+            "source": "dual",
+            "box": [
+                [
+                    0,
+                    375
+                ],
+                [
+                    1390,
+                    375
+                ],
+                [
+                    1390,
+                    500
+                ],
+                [
+                    0,
+                    500
+                ]
+            ],
+            "box_xywh": [
+                0,
+                375,
+                1390,
+                125
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": 5
+        },
+        "5": {
+            "step_number": 5,
+            "text": "Step 5: COMPLETE | JOURN | directly | (SAFE | JOURNEY)",
+            "action": "COMPLETE | JOURN | directly | (SAFE | JOURNEY)",
+            "visual_desc": "Stay alert for arrival announcements and destination",
+            "ocr_text": "COMPLETE | JOURN | directly | (SAFE | JOURNEY)",
+            "source": "dual",
+            "box": [
+                [
+                    0,
+                    500
+                ],
+                [
+                    1390,
+                    500
+                ],
+                [
+                    1390,
+                    625
+                ],
+                [
+                    0,
+                    625
+                ]
+            ],
+            "box_xywh": [
+                0,
+                500,
+                1390,
+                125
+            ],
+            "confidence": 0.95,
+            "previous": 4,
+            "next": 6
+        },
+        "6": {
+            "step_number": 6,
+            "text": "Step 6: passing | vehicle? | OBSERVE | ROAD | TRAFFIC | DRIVE | WITH | CAUTION | NATLIEAL | TLIC | PLIIC\\ | ARAMIL | ETT | CArrIV | DOORS | OPEN | CONFIRM | BUS | DOORS | BOARD | DIRECTL' | rriilivaAnral | AIANT | MIICLI",
+            "action": "passing | vehicle? | OBSERVE | ROAD | TRAFFIC | DRIVE | WITH | CAUTION | NATLIEAL | TLIC | PLIIC\\ | ARAMIL | ETT | CArrIV | DOORS | OPEN | CONFIRM | BUS | DOORS | BOARD | DIRECTL' | rriilivaAnral | AIANT | MIICLI",
+            "visual_desc": "Wait until vehicle stops completely before exiting",
+            "ocr_text": "passing | vehicle? | OBSERVE | ROAD | TRAFFIC | DRIVE | WITH | CAUTION | NATLIEAL | TLIC | PLIIC\\ | ARAMIL | ETT | CArrIV | DOORS | OPEN | CONFIRM | BUS | DOORS | BOARD | DIRECTL' | rriilivaAnral | AIANT | MIICLI",
+            "source": "dual",
+            "box": [
+                [
+                    0,
+                    625
+                ],
+                [
+                    1390,
+                    625
+                ],
+                [
+                    1390,
+                    752
+                ],
+                [
+                    0,
+                    752
+                ]
+            ],
+            "box_xywh": [
+                0,
+                625,
+                1390,
+                127
+            ],
+            "confidence": 0.95,
+            "previous": 5,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

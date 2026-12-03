@@ -1,0 +1,165 @@
+{
+    "title": "First Aid Procedure",
+    "poster_type": "text_procedure",
+    "is_textless": false,
+    "metadata": {
+        "title": "First Aid Procedure",
+        "total_steps": 4,
+        "start_step": 1,
+        "end_step": 4,
+        "flow_direction": "Left-to-Right",
+        "is_textless": false,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: Assess the situation and ensure surroundings are safe",
+            "action": "Assess the situation and ensure surroundings are safe",
+            "visual_desc": "Assess the situation and ensure surroundings are safe",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    3,
+                    125
+                ],
+                [
+                    1372,
+                    125
+                ],
+                [
+                    1372,
+                    253
+                ],
+                [
+                    3,
+                    253
+                ]
+            ],
+            "box_xywh": [
+                3,
+                125,
+                1369,
+                128
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Sanitize hands and wear protective gloves or mask",
+            "action": "Sanitize hands and wear protective gloves or mask",
+            "visual_desc": "Sanitize hands and wear protective gloves or mask",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    3,
+                    259
+                ],
+                [
+                    1372,
+                    259
+                ],
+                [
+                    1372,
+                    377
+                ],
+                [
+                    3,
+                    377
+                ]
+            ],
+            "box_xywh": [
+                3,
+                259,
+                1369,
+                118
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Administer primary care or apply clean dressing/bandage",
+            "action": "Administer primary care or apply clean dressing/bandage",
+            "visual_desc": "Administer primary care or apply clean dressing/bandage",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    3,
+                    455
+                ],
+                [
+                    1372,
+                    455
+                ],
+                [
+                    1372,
+                    584
+                ],
+                [
+                    3,
+                    584
+                ]
+            ],
+            "box_xywh": [
+                3,
+                455,
+                1369,
+                129
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Keep patient calm and call emergency services if needed",
+            "action": "Keep patient calm and call emergency services if needed",
+            "visual_desc": "Keep patient calm and call emergency services if needed",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    3,
+                    590
+                ],
+                [
+                    1372,
+                    590
+                ],
+                [
+                    1372,
+                    696
+                ],
+                [
+                    3,
+                    696
+                ]
+            ],
+            "box_xywh": [
+                3,
+                590,
+                1369,
+                106
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

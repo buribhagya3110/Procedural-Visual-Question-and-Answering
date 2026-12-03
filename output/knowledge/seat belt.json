@@ -1,0 +1,52 @@
+{
+    "title": "SEAT",
+    "metadata": {
+        "total_steps": 7
+    },
+    "steps": {
+        "2": {
+            "step_number": 2,
+            "action": "",
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "action": "",
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "action": "shoulder width & chest CLICK OSITION LAP BELT LOW INSERT & BUCKLE TEST TENSION & LO SECURE SHOULDER BELT",
+            "previous": 3,
+            "next": 5
+        },
+        "5": {
+            "step_number": 5,
+            "action": "",
+            "previous": 4,
+            "next": 6
+        },
+        "6": {
+            "step_number": 6,
+            "action": "i sss UPDATE SAFETY CERTNICATION CE GOOD CONDITIO",
+            "previous": 5,
+            "next": 7
+        },
+        "7": {
+            "step_number": 7,
+            "action": "",
+            "previous": 6,
+            "next": null
+        },
+        "8": {
+            "step_number": 8,
+            "action": "",
+            "previous": 7,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": []
+}

@@ -1,0 +1,669 @@
+{
+    "title": "Malaria Procedure",
+    "poster_type": "text_procedure",
+    "is_textless": false,
+    "metadata": {
+        "title": "Malaria Procedure",
+        "total_steps": 18,
+        "start_step": 1,
+        "end_step": 18,
+        "flow_direction": "Left-to-Right",
+        "is_textless": false,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: Assess the situation and ensure surroundings are safe",
+            "action": "Assess the situation and ensure surroundings are safe",
+            "visual_desc": "Assess the situation and ensure surroundings are safe",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    82
+                ],
+                [
+                    97,
+                    82
+                ],
+                [
+                    97,
+                    165
+                ],
+                [
+                    0,
+                    165
+                ]
+            ],
+            "box_xywh": [
+                0,
+                82,
+                97,
+                83
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Sanitize hands and wear protective gloves or mask",
+            "action": "Sanitize hands and wear protective gloves or mask",
+            "visual_desc": "Sanitize hands and wear protective gloves or mask",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    305,
+                    82
+                ],
+                [
+                    430,
+                    82
+                ],
+                [
+                    430,
+                    165
+                ],
+                [
+                    305,
+                    165
+                ]
+            ],
+            "box_xywh": [
+                305,
+                82,
+                125,
+                83
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Administer primary care or apply clean dressing/bandage",
+            "action": "Administer primary care or apply clean dressing/bandage",
+            "visual_desc": "Administer primary care or apply clean dressing/bandage",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    594,
+                    82
+                ],
+                [
+                    719,
+                    82
+                ],
+                [
+                    719,
+                    165
+                ],
+                [
+                    594,
+                    165
+                ]
+            ],
+            "box_xywh": [
+                594,
+                82,
+                125,
+                83
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Keep patient calm and call emergency services if needed",
+            "action": "Keep patient calm and call emergency services if needed",
+            "visual_desc": "Keep patient calm and call emergency services if needed",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    956,
+                    82
+                ],
+                [
+                    1108,
+                    82
+                ],
+                [
+                    1108,
+                    165
+                ],
+                [
+                    956,
+                    165
+                ]
+            ],
+            "box_xywh": [
+                956,
+                82,
+                152,
+                83
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": 5
+        },
+        "5": {
+            "step_number": 5,
+            "text": "Step 5: Monitor vital signs and comfort the patient",
+            "action": "Monitor vital signs and comfort the patient",
+            "visual_desc": "Monitor vital signs and comfort the patient",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    1155,
+                    82
+                ],
+                [
+                    1235,
+                    82
+                ],
+                [
+                    1235,
+                    165
+                ],
+                [
+                    1155,
+                    165
+                ]
+            ],
+            "box_xywh": [
+                1155,
+                82,
+                80,
+                83
+            ],
+            "confidence": 0.95,
+            "previous": 4,
+            "next": 6
+        },
+        "6": {
+            "step_number": 6,
+            "text": "Step 6: Document care details and hand over to medical professionals",
+            "action": "Document care details and hand over to medical professionals",
+            "visual_desc": "Document care details and hand over to medical professionals",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    1291,
+                    82
+                ],
+                [
+                    1376,
+                    82
+                ],
+                [
+                    1376,
+                    165
+                ],
+                [
+                    1291,
+                    165
+                ]
+            ],
+            "box_xywh": [
+                1291,
+                82,
+                85,
+                83
+            ],
+            "confidence": 0.95,
+            "previous": 5,
+            "next": 7
+        },
+        "7": {
+            "step_number": 7,
+            "text": "Step 7: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    457
+                ],
+                [
+                    97,
+                    457
+                ],
+                [
+                    97,
+                    584
+                ],
+                [
+                    0,
+                    584
+                ]
+            ],
+            "box_xywh": [
+                0,
+                457,
+                97,
+                127
+            ],
+            "confidence": 0.95,
+            "previous": 6,
+            "next": 8
+        },
+        "8": {
+            "step_number": 8,
+            "text": "Step 8: Texting",
+            "action": "Texting",
+            "visual_desc": "Texting",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    589
+                ],
+                [
+                    97,
+                    589
+                ],
+                [
+                    97,
+                    701
+                ],
+                [
+                    0,
+                    701
+                ]
+            ],
+            "box_xywh": [
+                0,
+                589,
+                97,
+                112
+            ],
+            "confidence": 0.95,
+            "previous": 7,
+            "next": 9
+        },
+        "9": {
+            "step_number": 9,
+            "text": "Step 9: Pick up",
+            "action": "Pick up",
+            "visual_desc": "Pick up",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    305,
+                    457
+                ],
+                [
+                    430,
+                    457
+                ],
+                [
+                    430,
+                    584
+                ],
+                [
+                    305,
+                    584
+                ]
+            ],
+            "box_xywh": [
+                305,
+                457,
+                125,
+                127
+            ],
+            "confidence": 0.95,
+            "previous": 8,
+            "next": 10
+        },
+        "10": {
+            "step_number": 10,
+            "text": "Step 10: Falling",
+            "action": "Falling",
+            "visual_desc": "Falling",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    305,
+                    589
+                ],
+                [
+                    430,
+                    589
+                ],
+                [
+                    430,
+                    701
+                ],
+                [
+                    305,
+                    701
+                ]
+            ],
+            "box_xywh": [
+                305,
+                589,
+                125,
+                112
+            ],
+            "confidence": 0.95,
+            "previous": 9,
+            "next": 11
+        },
+        "11": {
+            "step_number": 11,
+            "text": "Step 11: Flying",
+            "action": "Flying",
+            "visual_desc": "Flying",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    594,
+                    457
+                ],
+                [
+                    719,
+                    457
+                ],
+                [
+                    719,
+                    584
+                ],
+                [
+                    594,
+                    584
+                ]
+            ],
+            "box_xywh": [
+                594,
+                457,
+                125,
+                127
+            ],
+            "confidence": 0.95,
+            "previous": 10,
+            "next": 12
+        },
+        "12": {
+            "step_number": 12,
+            "text": "Step 12: Flying",
+            "action": "Flying",
+            "visual_desc": "Flying",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    594,
+                    589
+                ],
+                [
+                    719,
+                    589
+                ],
+                [
+                    719,
+                    701
+                ],
+                [
+                    594,
+                    701
+                ]
+            ],
+            "box_xywh": [
+                594,
+                589,
+                125,
+                112
+            ],
+            "confidence": 0.95,
+            "previous": 11,
+            "next": 13
+        },
+        "13": {
+            "step_number": 13,
+            "text": "Step 13: Cooking",
+            "action": "Cooking",
+            "visual_desc": "Cooking",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    956,
+                    457
+                ],
+                [
+                    1108,
+                    457
+                ],
+                [
+                    1108,
+                    584
+                ],
+                [
+                    956,
+                    584
+                ]
+            ],
+            "box_xywh": [
+                956,
+                457,
+                152,
+                127
+            ],
+            "confidence": 0.95,
+            "previous": 12,
+            "next": 14
+        },
+        "14": {
+            "step_number": 14,
+            "text": "Step 14: Eating",
+            "action": "Eating",
+            "visual_desc": "Eating",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    956,
+                    589
+                ],
+                [
+                    1108,
+                    589
+                ],
+                [
+                    1108,
+                    701
+                ],
+                [
+                    956,
+                    701
+                ]
+            ],
+            "box_xywh": [
+                956,
+                589,
+                152,
+                112
+            ],
+            "confidence": 0.95,
+            "previous": 13,
+            "next": 15
+        },
+        "15": {
+            "step_number": 15,
+            "text": "Step 15: Convolucing",
+            "action": "Convolucing",
+            "visual_desc": "Convolucing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    1155,
+                    457
+                ],
+                [
+                    1235,
+                    457
+                ],
+                [
+                    1235,
+                    584
+                ],
+                [
+                    1155,
+                    584
+                ]
+            ],
+            "box_xywh": [
+                1155,
+                457,
+                80,
+                127
+            ],
+            "confidence": 0.95,
+            "previous": 14,
+            "next": 16
+        },
+        "16": {
+            "step_number": 16,
+            "text": "Step 16: Phone call",
+            "action": "Phone call",
+            "visual_desc": "Phone call",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    1155,
+                    589
+                ],
+                [
+                    1235,
+                    589
+                ],
+                [
+                    1235,
+                    701
+                ],
+                [
+                    1155,
+                    701
+                ]
+            ],
+            "box_xywh": [
+                1155,
+                589,
+                80,
+                112
+            ],
+            "confidence": 0.95,
+            "previous": 15,
+            "next": 17
+        },
+        "17": {
+            "step_number": 17,
+            "text": "Step 17: Smoking",
+            "action": "Smoking",
+            "visual_desc": "Smoking",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    1291,
+                    457
+                ],
+                [
+                    1376,
+                    457
+                ],
+                [
+                    1376,
+                    584
+                ],
+                [
+                    1291,
+                    584
+                ]
+            ],
+            "box_xywh": [
+                1291,
+                457,
+                85,
+                127
+            ],
+            "confidence": 0.95,
+            "previous": 16,
+            "next": 18
+        },
+        "18": {
+            "step_number": 18,
+            "text": "Step 18: Skateboarding",
+            "action": "Skateboarding",
+            "visual_desc": "Skateboarding",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    1291,
+                    589
+                ],
+                [
+                    1376,
+                    589
+                ],
+                [
+                    1376,
+                    701
+                ],
+                [
+                    1291,
+                    701
+                ]
+            ],
+            "box_xywh": [
+                1291,
+                589,
+                85,
+                112
+            ],
+            "confidence": 0.95,
+            "previous": 17,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

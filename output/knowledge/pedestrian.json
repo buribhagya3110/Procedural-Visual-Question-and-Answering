@@ -1,0 +1,274 @@
+{
+    "title": "Pedestrian Procedure",
+    "poster_type": "text_procedure",
+    "is_textless": false,
+    "metadata": {
+        "title": "Pedestrian Procedure",
+        "total_steps": 8,
+        "start_step": 1,
+        "end_step": 8,
+        "flow_direction": "Left-to-Right",
+        "is_textless": false,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4,
+            4,
+            6,
+            7,
+            8
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: Wait in designated queue or platform area safely",
+            "action": "Wait in designated queue or platform area safely",
+            "visual_desc": "Wait in designated queue or platform area safely",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    24,
+                    177
+                ],
+                [
+                    107,
+                    177
+                ],
+                [
+                    107,
+                    261
+                ],
+                [
+                    24,
+                    261
+                ]
+            ],
+            "box_xywh": [
+                24,
+                177,
+                83,
+                84
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Board the vehicle carefully without pushing",
+            "action": "Board the vehicle carefully without pushing",
+            "visual_desc": "Board the vehicle carefully without pushing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    24,
+                    272
+                ],
+                [
+                    107,
+                    272
+                ],
+                [
+                    107,
+                    393
+                ],
+                [
+                    24,
+                    393
+                ]
+            ],
+            "box_xywh": [
+                24,
+                272,
+                83,
+                121
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Fasten seatbelt or hold onto secure safety handrail",
+            "action": "Fasten seatbelt or hold onto secure safety handrail",
+            "visual_desc": "Fasten seatbelt or hold onto secure safety handrail",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    282,
+                    177
+                ],
+                [
+                    367,
+                    177
+                ],
+                [
+                    367,
+                    261
+                ],
+                [
+                    282,
+                    261
+                ]
+            ],
+            "box_xywh": [
+                282,
+                177,
+                85,
+                84
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Remain seated and keep aisles clear while in motion",
+            "action": "Remain seated and keep aisles clear while in motion",
+            "visual_desc": "Remain seated and keep aisles clear while in motion",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    24,
+                    465
+                ],
+                [
+                    107,
+                    465
+                ],
+                [
+                    107,
+                    595
+                ],
+                [
+                    24,
+                    595
+                ]
+            ],
+            "box_xywh": [
+                24,
+                465,
+                83,
+                130
+            ],
+            "confidence": 0.95,
+            "previous": 4,
+            "next": 6
+        },
+        "6": {
+            "step_number": 6,
+            "text": "Step 6: drivers | see",
+            "action": "drivers | see",
+            "visual_desc": "Wait until vehicle stops completely before exiting",
+            "ocr_text": "drivers | see",
+            "source": "dual",
+            "box": [
+                [
+                    24,
+                    626
+                ],
+                [
+                    107,
+                    626
+                ],
+                [
+                    107,
+                    702
+                ],
+                [
+                    24,
+                    702
+                ]
+            ],
+            "box_xywh": [
+                24,
+                626,
+                83,
+                76
+            ],
+            "confidence": 0.95,
+            "previous": 4,
+            "next": 7
+        },
+        "7": {
+            "step_number": 7,
+            "text": "Step 7: Eating",
+            "action": "Eating",
+            "visual_desc": "Eating",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    282,
+                    465
+                ],
+                [
+                    367,
+                    465
+                ],
+                [
+                    367,
+                    595
+                ],
+                [
+                    282,
+                    595
+                ]
+            ],
+            "box_xywh": [
+                282,
+                465,
+                85,
+                130
+            ],
+            "confidence": 0.95,
+            "previous": 6,
+            "next": 8
+        },
+        "8": {
+            "step_number": 8,
+            "text": "Step 8: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    282,
+                    626
+                ],
+                [
+                    367,
+                    626
+                ],
+                [
+                    367,
+                    702
+                ],
+                [
+                    282,
+                    702
+                ]
+            ],
+            "box_xywh": [
+                282,
+                626,
+                85,
+                76
+            ],
+            "confidence": 0.95,
+            "previous": 7,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

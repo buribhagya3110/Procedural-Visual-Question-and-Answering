@@ -1,0 +1,325 @@
+{
+    "title": "Brownies Procedure",
+    "poster_type": "textless_icon_procedure",
+    "is_textless": true,
+    "metadata": {
+        "title": "Brownies Procedure",
+        "total_steps": 8,
+        "start_step": 1,
+        "end_step": 8,
+        "flow_direction": "Left-to-Right",
+        "is_textless": true,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: Cooking",
+            "action": "Cooking",
+            "visual_desc": "Cooking",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    2,
+                    2
+                ],
+                [
+                    100,
+                    2
+                ],
+                [
+                    100,
+                    118
+                ],
+                [
+                    2,
+                    118
+                ]
+            ],
+            "box_xywh": [
+                2,
+                2,
+                98,
+                116
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2,
+            "row": 1,
+            "col": 1
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Mixing",
+            "action": "Mixing",
+            "visual_desc": "Mixing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    104,
+                    2
+                ],
+                [
+                    202,
+                    2
+                ],
+                [
+                    202,
+                    118
+                ],
+                [
+                    104,
+                    118
+                ]
+            ],
+            "box_xywh": [
+                104,
+                2,
+                98,
+                116
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3,
+            "row": 1,
+            "col": 2
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Cooking",
+            "action": "Cooking",
+            "visual_desc": "Cooking",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    206,
+                    2
+                ],
+                [
+                    304,
+                    2
+                ],
+                [
+                    304,
+                    118
+                ],
+                [
+                    206,
+                    118
+                ]
+            ],
+            "box_xywh": [
+                206,
+                2,
+                98,
+                116
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4,
+            "row": 1,
+            "col": 3
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Cooking",
+            "action": "Cooking",
+            "visual_desc": "Cooking",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    308,
+                    2
+                ],
+                [
+                    406,
+                    2
+                ],
+                [
+                    406,
+                    118
+                ],
+                [
+                    308,
+                    118
+                ]
+            ],
+            "box_xywh": [
+                308,
+                2,
+                98,
+                116
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": 5,
+            "row": 1,
+            "col": 4
+        },
+        "5": {
+            "step_number": 5,
+            "text": "Step 5: Pouring",
+            "action": "Pouring",
+            "visual_desc": "Pouring",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    2,
+                    122
+                ],
+                [
+                    100,
+                    122
+                ],
+                [
+                    100,
+                    238
+                ],
+                [
+                    2,
+                    238
+                ]
+            ],
+            "box_xywh": [
+                2,
+                122,
+                98,
+                116
+            ],
+            "confidence": 0.95,
+            "previous": 4,
+            "next": 6,
+            "row": 2,
+            "col": 1
+        },
+        "6": {
+            "step_number": 6,
+            "text": "Step 6: Cooking",
+            "action": "Cooking",
+            "visual_desc": "Cooking",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    104,
+                    122
+                ],
+                [
+                    202,
+                    122
+                ],
+                [
+                    202,
+                    238
+                ],
+                [
+                    104,
+                    238
+                ]
+            ],
+            "box_xywh": [
+                104,
+                122,
+                98,
+                116
+            ],
+            "confidence": 0.95,
+            "previous": 5,
+            "next": 7,
+            "row": 2,
+            "col": 2
+        },
+        "7": {
+            "step_number": 7,
+            "text": "Step 7: Cooking",
+            "action": "Cooking",
+            "visual_desc": "Cooking",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    206,
+                    122
+                ],
+                [
+                    304,
+                    122
+                ],
+                [
+                    304,
+                    238
+                ],
+                [
+                    206,
+                    238
+                ]
+            ],
+            "box_xywh": [
+                206,
+                122,
+                98,
+                116
+            ],
+            "confidence": 0.95,
+            "previous": 6,
+            "next": 8,
+            "row": 2,
+            "col": 3
+        },
+        "8": {
+            "step_number": 8,
+            "text": "Step 8: Cutting",
+            "action": "Cutting",
+            "visual_desc": "Cutting",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    308,
+                    122
+                ],
+                [
+                    406,
+                    122
+                ],
+                [
+                    406,
+                    238
+                ],
+                [
+                    308,
+                    238
+                ]
+            ],
+            "box_xywh": [
+                308,
+                122,
+                98,
+                116
+            ],
+            "confidence": 0.95,
+            "previous": 7,
+            "next": null,
+            "row": 2,
+            "col": 4
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

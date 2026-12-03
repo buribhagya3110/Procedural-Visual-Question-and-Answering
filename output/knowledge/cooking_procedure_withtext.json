@@ -1,0 +1,201 @@
+{
+    "title": "Cooking Procedure Withtext Procedure",
+    "poster_type": "text_procedure",
+    "is_textless": false,
+    "metadata": {
+        "title": "Cooking Procedure Withtext Procedure",
+        "total_steps": 5,
+        "start_step": 1,
+        "end_step": 5,
+        "flow_direction": "Top-to-Bottom",
+        "is_textless": false,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: Cooking",
+            "action": "Cooking",
+            "visual_desc": "Cooking",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    3,
+                    0
+                ],
+                [
+                    600,
+                    0
+                ],
+                [
+                    600,
+                    121
+                ],
+                [
+                    3,
+                    121
+                ]
+            ],
+            "box_xywh": [
+                3,
+                0,
+                597,
+                121
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Wash",
+            "action": "Wash",
+            "visual_desc": "Washing",
+            "ocr_text": "Wash",
+            "source": "dual",
+            "box": [
+                [
+                    73,
+                    148
+                ],
+                [
+                    349,
+                    148
+                ],
+                [
+                    349,
+                    296
+                ],
+                [
+                    73,
+                    296
+                ]
+            ],
+            "box_xywh": [
+                73,
+                148,
+                276,
+                148
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Cutting",
+            "action": "Cutting",
+            "visual_desc": "Cutting",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    49,
+                    349
+                ],
+                [
+                    323,
+                    349
+                ],
+                [
+                    323,
+                    501
+                ],
+                [
+                    49,
+                    501
+                ]
+            ],
+            "box_xywh": [
+                49,
+                349,
+                274,
+                152
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Cook",
+            "action": "Cook",
+            "visual_desc": "Cooking",
+            "ocr_text": "Cook",
+            "source": "dual",
+            "box": [
+                [
+                    67,
+                    600
+                ],
+                [
+                    344,
+                    600
+                ],
+                [
+                    344,
+                    711
+                ],
+                [
+                    67,
+                    711
+                ]
+            ],
+            "box_xywh": [
+                67,
+                600,
+                277,
+                111
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": 5
+        },
+        "5": {
+            "step_number": 5,
+            "text": "Step 5: Serve",
+            "action": "Serve",
+            "visual_desc": "Perform Step 5",
+            "ocr_text": "Serve",
+            "source": "dual",
+            "box": [
+                [
+                    52,
+                    793
+                ],
+                [
+                    350,
+                    793
+                ],
+                [
+                    350,
+                    921
+                ],
+                [
+                    52,
+                    921
+                ]
+            ],
+            "box_xywh": [
+                52,
+                793,
+                298,
+                128
+            ],
+            "confidence": 0.95,
+            "previous": 4,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

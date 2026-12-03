@@ -1,0 +1,417 @@
+{
+    "title": "Passport Procedure",
+    "poster_type": "text_procedure",
+    "is_textless": false,
+    "metadata": {
+        "title": "Passport Procedure",
+        "total_steps": 11,
+        "start_step": 1,
+        "end_step": 11,
+        "flow_direction": "Top-to-Bottom",
+        "is_textless": false,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: How | Passport | Verification | Works",
+            "action": "How | Passport | Verification | Works",
+            "visual_desc": "Work",
+            "ocr_text": "How | Passport | Verification | Works",
+            "source": "dual",
+            "box": [
+                [
+                    269,
+                    233
+                ],
+                [
+                    1281,
+                    233
+                ],
+                [
+                    1281,
+                    348
+                ],
+                [
+                    269,
+                    348
+                ]
+            ],
+            "box_xywh": [
+                269,
+                233,
+                1012,
+                115
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: SIGNZY",
+            "action": "SIGNZY",
+            "visual_desc": "Stopping",
+            "ocr_text": "SIGNZY",
+            "source": "dual",
+            "box": [
+                [
+                    1283,
+                    55
+                ],
+                [
+                    1475,
+                    55
+                ],
+                [
+                    1475,
+                    199
+                ],
+                [
+                    1283,
+                    199
+                ]
+            ],
+            "box_xywh": [
+                1283,
+                55,
+                192,
+                144
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Login",
+            "action": "Login",
+            "visual_desc": "Login",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    167,
+                    500
+                ],
+                [
+                    567,
+                    500
+                ],
+                [
+                    567,
+                    894
+                ],
+                [
+                    167,
+                    894
+                ]
+            ],
+            "box_xywh": [
+                167,
+                500,
+                400,
+                394
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Turning",
+            "action": "Turning",
+            "visual_desc": "Turning",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    485,
+                    565
+                ],
+                [
+                    645,
+                    565
+                ],
+                [
+                    645,
+                    642
+                ],
+                [
+                    485,
+                    642
+                ]
+            ],
+            "box_xywh": [
+                485,
+                565,
+                160,
+                77
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": 5
+        },
+        "5": {
+            "step_number": 5,
+            "text": "Step 5: Data | extraction",
+            "action": "Data | extraction",
+            "visual_desc": "Data entry",
+            "ocr_text": "Data | extraction",
+            "source": "dual",
+            "box": [
+                [
+                    594,
+                    475
+                ],
+                [
+                    928,
+                    475
+                ],
+                [
+                    928,
+                    895
+                ],
+                [
+                    594,
+                    895
+                ]
+            ],
+            "box_xywh": [
+                594,
+                475,
+                334,
+                420
+            ],
+            "confidence": 0.95,
+            "previous": 4,
+            "next": 6
+        },
+        "6": {
+            "step_number": 6,
+            "text": "Step 6: Turning",
+            "action": "Turning",
+            "visual_desc": "Turning",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    871,
+                    565
+                ],
+                [
+                    1030,
+                    565
+                ],
+                [
+                    1030,
+                    642
+                ],
+                [
+                    871,
+                    642
+                ]
+            ],
+            "box_xywh": [
+                871,
+                565,
+                159,
+                77
+            ],
+            "confidence": 0.95,
+            "previous": 5,
+            "next": 7
+        },
+        "7": {
+            "step_number": 7,
+            "text": "Step 7: Enter and down",
+            "action": "Enter and down",
+            "visual_desc": "Enter and down",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    1071,
+                    460
+                ],
+                [
+                    1259,
+                    460
+                ],
+                [
+                    1259,
+                    691
+                ],
+                [
+                    1071,
+                    691
+                ]
+            ],
+            "box_xywh": [
+                1071,
+                460,
+                188,
+                231
+            ],
+            "confidence": 0.95,
+            "previous": 6,
+            "next": 8
+        },
+        "8": {
+            "step_number": 8,
+            "text": "Step 8: Database | cross-reference",
+            "action": "Database | cross-reference",
+            "visual_desc": "Stop",
+            "ocr_text": "Database | cross-reference",
+            "source": "dual",
+            "box": [
+                [
+                    956,
+                    739
+                ],
+                [
+                    1381,
+                    739
+                ],
+                [
+                    1381,
+                    893
+                ],
+                [
+                    956,
+                    893
+                ]
+            ],
+            "box_xywh": [
+                956,
+                739,
+                425,
+                154
+            ],
+            "confidence": 0.95,
+            "previous": 7,
+            "next": 9
+        },
+        "9": {
+            "step_number": 9,
+            "text": "Step 9: Biometric | verification",
+            "action": "Biometric | verification",
+            "visual_desc": "Stop",
+            "ocr_text": "Biometric | verification",
+            "source": "dual",
+            "box": [
+                [
+                    976,
+                    897
+                ],
+                [
+                    1373,
+                    897
+                ],
+                [
+                    1373,
+                    1398
+                ],
+                [
+                    976,
+                    1398
+                ]
+            ],
+            "box_xywh": [
+                976,
+                897,
+                397,
+                501
+            ],
+            "confidence": 0.95,
+            "previous": 8,
+            "next": 10
+        },
+        "10": {
+            "step_number": 10,
+            "text": "Step 10: Step | Verification | results",
+            "action": "Step | Verification | results",
+            "visual_desc": "Perform Step 10",
+            "ocr_text": "Step | Verification | results",
+            "source": "dual",
+            "box": [
+                [
+                    594,
+                    1037
+                ],
+                [
+                    929,
+                    1037
+                ],
+                [
+                    929,
+                    1398
+                ],
+                [
+                    594,
+                    1398
+                ]
+            ],
+            "box_xywh": [
+                594,
+                1037,
+                335,
+                361
+            ],
+            "confidence": 0.95,
+            "previous": 9,
+            "next": 11
+        },
+        "11": {
+            "step_number": 11,
+            "text": "Step 11: Turning",
+            "action": "Turning",
+            "visual_desc": "Turning",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    883,
+                    1117
+                ],
+                [
+                    1042,
+                    1117
+                ],
+                [
+                    1042,
+                    1193
+                ],
+                [
+                    883,
+                    1193
+                ]
+            ],
+            "box_xywh": [
+                883,
+                1117,
+                159,
+                76
+            ],
+            "confidence": 0.95,
+            "previous": 10,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

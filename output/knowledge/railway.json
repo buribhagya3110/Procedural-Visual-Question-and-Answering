@@ -1,0 +1,22 @@
+{
+    "title": "DON'T BLOCK INTERSECTION",
+    "metadata": {
+        "total_steps": 2
+    },
+    "steps": {
+        "3": {
+            "step_number": 3,
+            "action": "& GATES KEEP be aware never CLEAR stop STOP DON'T BLOCK CROSSING LOOK AND LISTEN NEVER STOP YOUR VEHICLE STOP FOR RED LIGHTS INTERSECTION FOR TRAINS ON TRACKS & LOWERING GATES CONFIRM GATES ARE CLEAR CROSSING (DO NOT LINGER) WAIT FOR A SECOND TRAIN safe on sidewalk",
+            "previous": 2,
+            "next": 6
+        },
+        "6": {
+            "step_number": 6,
+            "action": "• ensure cross clear directly linger safe o second train? X sidewa linger ensure clear DRIVE WITH CAUTIO CROSS CROSSING DIRECTLY CHECK FOR A SECOND TRAIN CONFIRM CROSSING",
+            "previous": 5,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": []
+}

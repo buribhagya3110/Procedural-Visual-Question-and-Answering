@@ -1,0 +1,525 @@
+{
+    "title": "Cupcake Procedure",
+    "poster_type": "text_procedure",
+    "is_textless": false,
+    "metadata": {
+        "title": "Cupcake Procedure",
+        "total_steps": 14,
+        "start_step": 1,
+        "end_step": 14,
+        "flow_direction": "Top-to-Bottom",
+        "is_textless": false,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    18,
+                    0
+                ],
+                [
+                    103,
+                    0
+                ],
+                [
+                    103,
+                    125
+                ],
+                [
+                    18,
+                    125
+                ]
+            ],
+            "box_xywh": [
+                18,
+                0,
+                85,
+                125
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    744,
+                    0
+                ],
+                [
+                    833,
+                    0
+                ],
+                [
+                    833,
+                    125
+                ],
+                [
+                    744,
+                    125
+                ]
+            ],
+            "box_xywh": [
+                744,
+                0,
+                89,
+                125
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    18,
+                    153
+                ],
+                [
+                    103,
+                    153
+                ],
+                [
+                    103,
+                    310
+                ],
+                [
+                    18,
+                    310
+                ]
+            ],
+            "box_xywh": [
+                18,
+                153,
+                85,
+                157
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    744,
+                    153
+                ],
+                [
+                    833,
+                    153
+                ],
+                [
+                    833,
+                    310
+                ],
+                [
+                    744,
+                    310
+                ]
+            ],
+            "box_xywh": [
+                744,
+                153,
+                89,
+                157
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": 5
+        },
+        "5": {
+            "step_number": 5,
+            "text": "Step 5: Loading",
+            "action": "Loading",
+            "visual_desc": "Loading",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    18,
+                    310
+                ],
+                [
+                    103,
+                    310
+                ],
+                [
+                    103,
+                    380
+                ],
+                [
+                    18,
+                    380
+                ]
+            ],
+            "box_xywh": [
+                18,
+                310,
+                85,
+                70
+            ],
+            "confidence": 0.95,
+            "previous": 4,
+            "next": 6
+        },
+        "6": {
+            "step_number": 6,
+            "text": "Step 6: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    18,
+                    431
+                ],
+                [
+                    103,
+                    431
+                ],
+                [
+                    103,
+                    528
+                ],
+                [
+                    18,
+                    528
+                ]
+            ],
+            "box_xywh": [
+                18,
+                431,
+                85,
+                97
+            ],
+            "confidence": 0.95,
+            "previous": 5,
+            "next": 7
+        },
+        "7": {
+            "step_number": 7,
+            "text": "Step 7: Texting",
+            "action": "Texting",
+            "visual_desc": "Texting",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    744,
+                    310
+                ],
+                [
+                    833,
+                    310
+                ],
+                [
+                    833,
+                    380
+                ],
+                [
+                    744,
+                    380
+                ]
+            ],
+            "box_xywh": [
+                744,
+                310,
+                89,
+                70
+            ],
+            "confidence": 0.95,
+            "previous": 6,
+            "next": 8
+        },
+        "8": {
+            "step_number": 8,
+            "text": "Step 8: Playing wii",
+            "action": "Playing wii",
+            "visual_desc": "Playing wii",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    744,
+                    431
+                ],
+                [
+                    833,
+                    431
+                ],
+                [
+                    833,
+                    528
+                ],
+                [
+                    744,
+                    528
+                ]
+            ],
+            "box_xywh": [
+                744,
+                431,
+                89,
+                97
+            ],
+            "confidence": 0.95,
+            "previous": 7,
+            "next": 9
+        },
+        "9": {
+            "step_number": 9,
+            "text": "Step 9: Mouse",
+            "action": "Mouse",
+            "visual_desc": "Mouse",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    18,
+                    558
+                ],
+                [
+                    103,
+                    558
+                ],
+                [
+                    103,
+                    620
+                ],
+                [
+                    18,
+                    620
+                ]
+            ],
+            "box_xywh": [
+                18,
+                558,
+                85,
+                62
+            ],
+            "confidence": 0.95,
+            "previous": 8,
+            "next": 10
+        },
+        "10": {
+            "step_number": 10,
+            "text": "Step 10: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    18,
+                    679
+                ],
+                [
+                    103,
+                    679
+                ],
+                [
+                    103,
+                    817
+                ],
+                [
+                    18,
+                    817
+                ]
+            ],
+            "box_xywh": [
+                18,
+                679,
+                85,
+                138
+            ],
+            "confidence": 0.95,
+            "previous": 9,
+            "next": 11
+        },
+        "11": {
+            "step_number": 11,
+            "text": "Step 11: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    744,
+                    558
+                ],
+                [
+                    833,
+                    558
+                ],
+                [
+                    833,
+                    620
+                ],
+                [
+                    744,
+                    620
+                ]
+            ],
+            "box_xywh": [
+                744,
+                558,
+                89,
+                62
+            ],
+            "confidence": 0.95,
+            "previous": 10,
+            "next": 12
+        },
+        "12": {
+            "step_number": 12,
+            "text": "Step 12: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    744,
+                    679
+                ],
+                [
+                    833,
+                    679
+                ],
+                [
+                    833,
+                    817
+                ],
+                [
+                    744,
+                    817
+                ]
+            ],
+            "box_xywh": [
+                744,
+                679,
+                89,
+                138
+            ],
+            "confidence": 0.95,
+            "previous": 11,
+            "next": 13
+        },
+        "13": {
+            "step_number": 13,
+            "text": "Step 13: Stock",
+            "action": "Stock",
+            "visual_desc": "Texting",
+            "ocr_text": "Stock",
+            "source": "dual",
+            "box": [
+                [
+                    18,
+                    817
+                ],
+                [
+                    103,
+                    817
+                ],
+                [
+                    103,
+                    943
+                ],
+                [
+                    18,
+                    943
+                ]
+            ],
+            "box_xywh": [
+                18,
+                817,
+                85,
+                126
+            ],
+            "confidence": 0.95,
+            "previous": 12,
+            "next": 14
+        },
+        "14": {
+            "step_number": 14,
+            "text": "Step 14: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    744,
+                    817
+                ],
+                [
+                    833,
+                    817
+                ],
+                [
+                    833,
+                    943
+                ],
+                [
+                    744,
+                    943
+                ]
+            ],
+            "box_xywh": [
+                744,
+                817,
+                89,
+                126
+            ],
+            "confidence": 0.95,
+            "previous": 13,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

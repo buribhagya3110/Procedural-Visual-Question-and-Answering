@@ -1,0 +1,46 @@
+{
+    "title": "TRAFFIC SIGNAL",
+    "metadata": {
+        "total_steps": 6
+    },
+    "steps": {
+        "2": {
+            "step_number": 2,
+            "action": "speed is it yellow? check is it red? MONITORING SPEED & TRAFFIC IDENTIFYING SIGNAL STA APPROACHING THE SIGNAL OBSERVING FAR AHEAD GREEN YELLOW RED CLICK",
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "action": "",
+            "previous": 2,
+            "next": 4
+        },
+        "5": {
+            "step_number": 5,
+            "action": "",
+            "previous": 4,
+            "next": 6
+        },
+        "6": {
+            "step_number": 6,
+            "action": "",
+            "previous": 5,
+            "next": null
+        },
+        "7": {
+            "step_number": 7,
+            "action": "",
+            "previous": 6,
+            "next": null
+        },
+        "8": {
+            "step_number": 8,
+            "action": "SLOW SAFE STOP PROCEED SLOWING FOR YELLOW STOPPED AT RED PROCEEDING ON GREEN DRIVING WITH AWAREN",
+            "previous": 7,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": []
+}

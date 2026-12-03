@@ -1,0 +1,40 @@
+{
+    "title": "ROAD ACCIDENT",
+    "metadata": {
+        "total_steps": 5
+    },
+    "steps": {
+        "2": {
+            "step_number": 2,
+            "action": "",
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "action": "SERVICES ACTIVATE SELECT SAFE TURN OFF EMERGENCY PARKING HAZARD ENGINE MAKE LIGHTS SPOLY CALL",
+            "previous": 2,
+            "next": 4
+        },
+        "5": {
+            "step_number": 5,
+            "action": "",
+            "previous": 4,
+            "next": null
+        },
+        "7": {
+            "step_number": 7,
+            "action": "HAZARD CHECK * WOUND V/ X safe or ENSURE FIRE & + sidewa HAZARD CHECK ADMINISTER BASIC ATTEND TO INJURED CONFIRM NO IMMEDIATE ASSIST EMERGENCY CR",
+            "previous": 6,
+            "next": null
+        },
+        "911": {
+            "step_number": 911,
+            "action": "ASSESS SCENE SAFETY POSITION YOUR VEHICLE SAFELY STOP AND PREPARE TO EXIT ALERT EMERGENCY SERVI  CONFIRM FIRE & HAZARD PROVIDE REASSURANCE FIRST AID safe on sidewalk",
+            "previous": 910,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": []
+}

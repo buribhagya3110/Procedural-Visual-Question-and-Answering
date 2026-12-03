@@ -1,0 +1,671 @@
+{
+    "title": "Cleaness Procedure",
+    "poster_type": "text_procedure",
+    "is_textless": false,
+    "metadata": {
+        "title": "Cleaness Procedure",
+        "total_steps": 20,
+        "start_step": 1,
+        "end_step": 20,
+        "flow_direction": "Left-to-Right",
+        "is_textless": false,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            3,
+            4,
+            5,
+            7,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17,
+            18,
+            19,
+            20
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: Turning",
+            "action": "Turning",
+            "visual_desc": "Turning",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    82
+                ],
+                [
+                    101,
+                    82
+                ],
+                [
+                    101,
+                    165
+                ],
+                [
+                    0,
+                    165
+                ]
+            ],
+            "box_xywh": [
+                0,
+                82,
+                101,
+                83
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Drinking",
+            "action": "Drinking",
+            "visual_desc": "Drinking",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    192
+                ],
+                [
+                    101,
+                    192
+                ],
+                [
+                    101,
+                    274
+                ],
+                [
+                    0,
+                    274
+                ]
+            ],
+            "box_xywh": [
+                0,
+                192,
+                101,
+                82
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Flushing",
+            "action": "Flushing",
+            "visual_desc": "Flushing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    557,
+                    192
+                ],
+                [
+                    719,
+                    192
+                ],
+                [
+                    719,
+                    274
+                ],
+                [
+                    557,
+                    274
+                ]
+            ],
+            "box_xywh": [
+                557,
+                192,
+                162,
+                82
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Turn",
+            "action": "Turn",
+            "visual_desc": "Turn",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    302,
+                    192
+                ],
+                [
+                    385,
+                    192
+                ],
+                [
+                    385,
+                    274
+                ],
+                [
+                    302,
+                    274
+                ]
+            ],
+            "box_xywh": [
+                302,
+                192,
+                83,
+                82
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": 5
+        },
+        "5": {
+            "step_number": 5,
+            "text": "Step 5: Clock",
+            "action": "Clock",
+            "visual_desc": "Clock",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    557,
+                    82
+                ],
+                [
+                    719,
+                    82
+                ],
+                [
+                    719,
+                    165
+                ],
+                [
+                    557,
+                    165
+                ]
+            ],
+            "box_xywh": [
+                557,
+                82,
+                162,
+                83
+            ],
+            "confidence": 0.95,
+            "previous": 4,
+            "next": 7
+        },
+        "7": {
+            "step_number": 7,
+            "text": "Step 7: Face",
+            "action": "Face",
+            "visual_desc": "Face",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    960,
+                    494
+                ],
+                [
+                    1107,
+                    494
+                ],
+                [
+                    1107,
+                    563
+                ],
+                [
+                    960,
+                    563
+                ]
+            ],
+            "box_xywh": [
+                960,
+                494,
+                147,
+                69
+            ],
+            "confidence": 0.95,
+            "previous": 7,
+            "next": 8
+        },
+        "8": {
+            "step_number": 8,
+            "text": "Step 8: Turn on light",
+            "action": "Turn on light",
+            "visual_desc": "Turn on light",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    960,
+                    192
+                ],
+                [
+                    1107,
+                    192
+                ],
+                [
+                    1107,
+                    274
+                ],
+                [
+                    960,
+                    274
+                ]
+            ],
+            "box_xywh": [
+                960,
+                192,
+                147,
+                82
+            ],
+            "confidence": 0.95,
+            "previous": 7,
+            "next": 9
+        },
+        "9": {
+            "step_number": 9,
+            "text": "Step 9: Flying",
+            "action": "Flying",
+            "visual_desc": "Flying",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    494
+                ],
+                [
+                    101,
+                    494
+                ],
+                [
+                    101,
+                    563
+                ],
+                [
+                    0,
+                    563
+                ]
+            ],
+            "box_xywh": [
+                0,
+                494,
+                101,
+                69
+            ],
+            "confidence": 0.95,
+            "previous": 8,
+            "next": 10
+        },
+        "10": {
+            "step_number": 10,
+            "text": "Step 10: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    589
+                ],
+                [
+                    101,
+                    589
+                ],
+                [
+                    101,
+                    656
+                ],
+                [
+                    0,
+                    656
+                ]
+            ],
+            "box_xywh": [
+                0,
+                589,
+                101,
+                67
+            ],
+            "confidence": 0.95,
+            "previous": 9,
+            "next": 11
+        },
+        "11": {
+            "step_number": 11,
+            "text": "Step 11: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    302,
+                    494
+                ],
+                [
+                    385,
+                    494
+                ],
+                [
+                    385,
+                    563
+                ],
+                [
+                    302,
+                    563
+                ]
+            ],
+            "box_xywh": [
+                302,
+                494,
+                83,
+                69
+            ],
+            "confidence": 0.95,
+            "previous": 10,
+            "next": 12
+        },
+        "12": {
+            "step_number": 12,
+            "text": "Step 12: Hitting",
+            "action": "Hitting",
+            "visual_desc": "Hitting",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    302,
+                    589
+                ],
+                [
+                    385,
+                    589
+                ],
+                [
+                    385,
+                    656
+                ],
+                [
+                    302,
+                    656
+                ]
+            ],
+            "box_xywh": [
+                302,
+                589,
+                83,
+                67
+            ],
+            "confidence": 0.95,
+            "previous": 11,
+            "next": 13
+        },
+        "13": {
+            "step_number": 13,
+            "text": "Step 13: Wind sailing",
+            "action": "Wind sailing",
+            "visual_desc": "Wind sailing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    557,
+                    494
+                ],
+                [
+                    719,
+                    494
+                ],
+                [
+                    719,
+                    563
+                ],
+                [
+                    557,
+                    563
+                ]
+            ],
+            "box_xywh": [
+                557,
+                494,
+                162,
+                69
+            ],
+            "confidence": 0.95,
+            "previous": 12,
+            "next": 14
+        },
+        "14": {
+            "step_number": 14,
+            "text": "Step 14: Flying",
+            "action": "Flying",
+            "visual_desc": "Flying",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    557,
+                    589
+                ],
+                [
+                    719,
+                    589
+                ],
+                [
+                    719,
+                    656
+                ],
+                [
+                    557,
+                    656
+                ]
+            ],
+            "box_xywh": [
+                557,
+                589,
+                162,
+                67
+            ],
+            "confidence": 0.95,
+            "previous": 13,
+            "next": 16
+        },
+        "16": {
+            "step_number": 16,
+            "text": "Step 16: Skateboarding",
+            "action": "Skateboarding",
+            "visual_desc": "Skateboarding",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    960,
+                    589
+                ],
+                [
+                    1107,
+                    589
+                ],
+                [
+                    1107,
+                    656
+                ],
+                [
+                    960,
+                    656
+                ]
+            ],
+            "box_xywh": [
+                960,
+                589,
+                147,
+                67
+            ],
+            "confidence": 0.95,
+            "previous": 14,
+            "next": 17
+        },
+        "17": {
+            "step_number": 17,
+            "text": "Step 17: Walking",
+            "action": "Walking",
+            "visual_desc": "Walking",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    0,
+                    705
+                ],
+                [
+                    101,
+                    705
+                ],
+                [
+                    101,
+                    768
+                ],
+                [
+                    0,
+                    768
+                ]
+            ],
+            "box_xywh": [
+                0,
+                705,
+                101,
+                63
+            ],
+            "confidence": 0.95,
+            "previous": 16,
+            "next": 18
+        },
+        "18": {
+            "step_number": 18,
+            "text": "Step 18: Surfing",
+            "action": "Surfing",
+            "visual_desc": "Surfing",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    302,
+                    705
+                ],
+                [
+                    385,
+                    705
+                ],
+                [
+                    385,
+                    768
+                ],
+                [
+                    302,
+                    768
+                ]
+            ],
+            "box_xywh": [
+                302,
+                705,
+                83,
+                63
+            ],
+            "confidence": 0.95,
+            "previous": 17,
+            "next": 19
+        },
+        "19": {
+            "step_number": 19,
+            "text": "Step 19: PROTECTIVE",
+            "action": "PROTECTIVE",
+            "visual_desc": "Cutting",
+            "ocr_text": "PROTECTIVE",
+            "source": "dual",
+            "box": [
+                [
+                    557,
+                    705
+                ],
+                [
+                    719,
+                    705
+                ],
+                [
+                    719,
+                    768
+                ],
+                [
+                    557,
+                    768
+                ]
+            ],
+            "box_xywh": [
+                557,
+                705,
+                162,
+                63
+            ],
+            "confidence": 0.95,
+            "previous": 18,
+            "next": 20
+        },
+        "20": {
+            "step_number": 20,
+            "text": "Step 20: Stopping",
+            "action": "Stopping",
+            "visual_desc": "Stopping",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    960,
+                    705
+                ],
+                [
+                    1107,
+                    705
+                ],
+                [
+                    1107,
+                    768
+                ],
+                [
+                    960,
+                    768
+                ]
+            ],
+            "box_xywh": [
+                960,
+                705,
+                147,
+                63
+            ],
+            "confidence": 0.95,
+            "previous": 19,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}

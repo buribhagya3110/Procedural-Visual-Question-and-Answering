@@ -1,0 +1,165 @@
+{
+    "title": "Cooking Procedure Notext Procedure",
+    "poster_type": "textless_icon_procedure",
+    "is_textless": true,
+    "metadata": {
+        "title": "Cooking Procedure Notext Procedure",
+        "total_steps": 4,
+        "start_step": 1,
+        "end_step": 4,
+        "flow_direction": "Top-to-Bottom",
+        "is_textless": true,
+        "detected_step_numbers": [
+            1,
+            2,
+            3,
+            4
+        ]
+    },
+    "steps": {
+        "1": {
+            "step_number": 1,
+            "text": "Step 1: Wash and clean ingredients under water",
+            "action": "Wash and clean ingredients under water",
+            "visual_desc": "Wash and clean ingredients under water",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    233,
+                    78
+                ],
+                [
+                    371,
+                    78
+                ],
+                [
+                    371,
+                    227
+                ],
+                [
+                    233,
+                    227
+                ]
+            ],
+            "box_xywh": [
+                233,
+                78,
+                138,
+                149
+            ],
+            "confidence": 0.95,
+            "previous": null,
+            "next": 2
+        },
+        "2": {
+            "step_number": 2,
+            "text": "Step 2: Cut and chop ingredients into pieces",
+            "action": "Cut and chop ingredients into pieces",
+            "visual_desc": "Cut and chop ingredients into pieces",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    209,
+                    299
+                ],
+                [
+                    381,
+                    299
+                ],
+                [
+                    381,
+                    451
+                ],
+                [
+                    209,
+                    451
+                ]
+            ],
+            "box_xywh": [
+                209,
+                299,
+                172,
+                152
+            ],
+            "confidence": 0.95,
+            "previous": 1,
+            "next": 3
+        },
+        "3": {
+            "step_number": 3,
+            "text": "Step 3: Cook and heat ingredients on stove",
+            "action": "Cook and heat ingredients on stove",
+            "visual_desc": "Cook and heat ingredients on stove",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    227,
+                    570
+                ],
+                [
+                    407,
+                    570
+                ],
+                [
+                    407,
+                    681
+                ],
+                [
+                    227,
+                    681
+                ]
+            ],
+            "box_xywh": [
+                227,
+                570,
+                180,
+                111
+            ],
+            "confidence": 0.95,
+            "previous": 2,
+            "next": 4
+        },
+        "4": {
+            "step_number": 4,
+            "text": "Step 4: Plate and serve the finished dish",
+            "action": "Plate and serve the finished dish",
+            "visual_desc": "Plate and serve the finished dish",
+            "ocr_text": "",
+            "source": "visual",
+            "box": [
+                [
+                    212,
+                    783
+                ],
+                [
+                    396,
+                    783
+                ],
+                [
+                    396,
+                    911
+                ],
+                [
+                    212,
+                    911
+                ]
+            ],
+            "box_xywh": [
+                212,
+                783,
+                184,
+                128
+            ],
+            "confidence": 0.95,
+            "previous": 3,
+            "next": null
+        }
+    },
+    "warnings": [],
+    "notes": [
+        "Procedure held in Python memory."
+    ]
+}
